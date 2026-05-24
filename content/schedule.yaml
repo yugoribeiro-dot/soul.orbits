@@ -1,38 +1,38 @@
-# soul.orbits — auto-publish schedule (REEL-ONLY pivot, May 7 2026)
+# soul.orbits — auto-publish schedule (REEL-ONLY, recovery May 24 2026)
 #
-# Strategy reset:
-#   Carrosséis fora. 1 Reel/dia em prime time (20 UTC = 21h Lisboa).
-#   Razão: TikTok dá reach orgânico real apenas a Reels; carrossel auto-publish
-#   teve 3 falhas seguidas; Reels têm o maior ceiling de growth para conta a 0.
+# 14-day gap May 11-24 because schedule wasn't extended forward. Fixed now.
+# Recovery plan: cycle the 4 evergreen Reels for May 25-28, then NEW
+# content for May 29 onwards (next session).
 #
-# Each post has:
-#   date:  YYYY-MM-DD (UTC)
-#   slot:  evening (20:00 UTC = 21h Lisboa) — primary slot deprecated
-#   yaml:  path to post yaml relative to repo root
-#
-# Workflow triggers GitHub Actions at 14:00 and 20:00 UTC daily.
-# 14 UTC slot now skips cleanly (no posts scheduled). 20 UTC publishes.
+# 1 Reel/day in evening slot (20:00 UTC = 21h Lisbon WEST).
+# Dedup logic in publish_today.py prevents same-day duplicate publishes.
 
 posts:
-  # === Week 1 — May 4-10, 2026 ===
-  # (Mon May 4 + Tue May 5 already published manually before pivot — skipped here)
+  # === Week 1 (already published) ===
+  # May 4-9 manual + auto. Sky This Week (May 10 yaml) published May 24 22:35 UTC.
 
-  # Thu May 7 — Pluto retrograde Reel
-  - date: "2026-05-07"
-    slot: evening
-    yaml: content/week-01-real/04R-thu-may7-pluto-reel.yaml
+  # === Recovery cycle — May 25-28 (evergreen reels) ===
 
-  # Fri May 8 — Saturn doesn't punish
-  - date: "2026-05-08"
+  # Mon May 25 — Saturn doesn't punish (most evergreen)
+  - date: "2026-05-25"
     slot: evening
     yaml: content/week-01-real/05R-fri-may8-saturn-quote-reel.yaml
 
-  # Sat May 9 — Aries Sun (Saturn rebuild)
-  - date: "2026-05-09"
+  # Tue May 26 — Saturn in Aries 2.5-year transit
+  - date: "2026-05-26"
+    slot: evening
+    yaml: content/week-01-real/02R-tue-may5-saturn-aries-reel.yaml
+
+  # Wed May 27 — Pluto retrograde (still active until Oct)
+  - date: "2026-05-27"
+    slot: evening
+    yaml: content/week-01-real/04R-thu-may7-pluto-reel.yaml
+
+  # Thu May 28 — Aries Sun rebuild
+  - date: "2026-05-28"
     slot: evening
     yaml: content/week-01-real/06R-sat-may9-aries-sun-reel.yaml
 
-  # Sun May 10 — Sky this week ahead
-  - date: "2026-05-10"
-    slot: evening
-    yaml: content/week-01-real/07R-sun-may10-sky-week-reel.yaml
+  # === NEW CONTENT NEEDED for May 29 → Jun 7 ===
+  # Build Reels for real upcoming transits: Mars trine Saturn May 28,
+  # New Moon Gemini May 31, Mercury enters Cancer Jun 1, etc.
