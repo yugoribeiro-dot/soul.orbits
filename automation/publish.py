@@ -162,6 +162,37 @@ def publish_single(post_yaml: Path, caption: str, ig_user_id: str, token: str) -
     return {"type": "single", "creation_id": creation_id, "media_id": pub["id"]}
 
 
+def publish_story(post_yaml: Path, ig_user_id: str, token: str) -> dict:
+    """
+    Publish an Instagram Story (24h ephemeral).
+    Stories use media_type=STORIES. Captions are not supported by API for stories
+    (text must be baked into the image). Interactive elements (polls, sliders,
+    questions, music, mentions) are NOT available via API — must be added manually.
+
+    Image is rendered the same way as feed posts but at 1080×1920.
+    """
+    image_path = post_yaml.parent / "images" / f"{post_yaml.stem}.png"
+    if not image_path.exists():
+        raise SystemExit(f"story image not found: {image_path}")
+    image_url = public_image_url(image_path)
+
+    res = http_post(
+        f"{ig_user_id}/media",
+        {
+            "media_type": "STORIES",
+            "image_url": image_url,
+            "access_token": token,
+        },
+    )
+    creation_id = res["id"]
+    wait_for_container(creation_id, token, max_wait_s=120)
+    pub = http_post(
+        f"{ig_user_id}/media_publish",
+        {"creation_id": creation_id, "access_token": token},
+    )
+    return {"type": "story", "creation_id": creation_id, "media_id": pub["id"], "image_url": image_url}
+
+
 def publish_reel(post_yaml: Path, caption: str, ig_user_id: str, token: str) -> dict:
     """
     Publish an Instagram Reel.
@@ -293,7 +324,8 @@ def main():
         raise SystemExit(f"not found: {post_yaml}")
 
     data = yaml.safe_load(post_yaml.read_text(encoding="utf-8"))
-    caption = load_caption(post_yaml)
+    # Stories don't use captions (text is baked into the image).
+    caption = "" if data["template"].startswith("story_") else load_caption(post_yaml)
     token = env("META_ACCESS_TOKEN")
     ig_user_id = env("IG_USER_ID")
 
@@ -301,6 +333,8 @@ def main():
         result = publish_carousel(post_yaml, caption, ig_user_id, token)
     elif data["template"] == "reel":
         result = publish_reel(post_yaml, caption, ig_user_id, token)
+    elif data["template"].startswith("story_"):
+        result = publish_story(post_yaml, ig_user_id, token)
     else:
         result = publish_single(post_yaml, caption, ig_user_id, token)
 
