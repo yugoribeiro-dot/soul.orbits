@@ -1,0 +1,8 @@
+template: story_daily_transit
+fields:
+  label: TODAY
+  glyph: "☽ ♓"
+  headline: 'Moon in Pisces.'
+  subline: "Don't force the shape."
+  question: 'Notice pisces in your day.'
+  starfield: ""

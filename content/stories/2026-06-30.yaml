@@ -1,0 +1,8 @@
+template: story_daily_transit
+fields:
+  label: TODAY
+  glyph: "♃ ♌"
+  headline: 'Jupiter enters Leo.'
+  subline: 'Take up the space.'
+  question: 'How does Leo live in you?'
+  starfield: ""

@@ -1,0 +1,8 @@
+template: story_daily_transit
+fields:
+  label: TODAY
+  glyph: "☽ ♑"
+  headline: 'Moon enters Capricorn.'
+  subline: 'Build the structure.'
+  question: 'How does Capricorn live in you?'
+  starfield: ""

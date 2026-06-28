@@ -1,0 +1,8 @@
+template: story_daily_transit
+fields:
+  label: TODAY
+  glyph: "☽ ♑"
+  headline: 'Moon in Capricorn.'
+  subline: 'Build the structure.'
+  question: 'Notice capricorn in your day.'
+  starfield: ""

@@ -2,6 +2,8 @@ name: publish-daily
 
 on:
   schedule:
+    # 09:00 UTC every day — story_morning (auto-generated daily transit story)
+    - cron: "0 9 * * *"
     # 14:00 UTC every day — primary slot (carousel)
     - cron: "0 14 * * *"
     # 20:00 UTC every day — evening slot (Reel or weekend carousel)
@@ -9,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: "Which slot to publish (primary | evening)"
+        description: "Which slot to publish (story_morning | primary | evening)"
         required: false
         default: "primary"
       dry_run:
@@ -44,6 +46,8 @@ jobs:
             HOUR=$(date -u +%-H)
             if [ "$HOUR" -ge 18 ] && [ "$HOUR" -le 23 ]; then
               echo "slot=evening" >> $GITHUB_OUTPUT
+            elif [ "$HOUR" -ge 6 ] && [ "$HOUR" -le 11 ]; then
+              echo "slot=story_morning" >> $GITHUB_OUTPUT
             else
               echo "slot=primary" >> $GITHUB_OUTPUT
             fi

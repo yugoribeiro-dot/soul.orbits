@@ -1,0 +1,8 @@
+template: story_daily_transit
+fields:
+  label: TODAY
+  glyph: "☽ ♒"
+  headline: 'Moon in Aquarius.'
+  subline: 'Step outside the script.'
+  question: 'Notice aquarius in your day.'
+  starfield: ""
