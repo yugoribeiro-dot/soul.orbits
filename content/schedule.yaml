@@ -64,3 +64,35 @@ posts:
   - date: "2026-07-04"
     slot: evening
     yaml: reels/sign-archetypes/gemini.yaml
+
+  # === Week 2 Transit Reels — Jul 5 → Jul 11 ===
+  # Real transits via kerykeion: Jupiter enters Leo (Jul 5),
+  # Mars-Uranus aftermath, Mercury retro Cancer, Saturn-Neptune.
+
+  - date: "2026-07-05"
+    slot: evening
+    yaml: reels/transits-jul-w2/01-jupiter-leo.yaml
+
+  - date: "2026-07-06"
+    slot: evening
+    yaml: reels/transits-jul-w2/02-mars-uranus.yaml
+
+  - date: "2026-07-07"
+    slot: evening
+    yaml: reels/transits-jul-w2/03-mercury-retro.yaml
+
+  - date: "2026-07-08"
+    slot: evening
+    yaml: reels/transits-jul-w2/04-sun-cancer.yaml
+
+  - date: "2026-07-09"
+    slot: evening
+    yaml: reels/transits-jul-w2/05-saturn-neptune.yaml
+
+  - date: "2026-07-10"
+    slot: evening
+    yaml: reels/transits-jul-w2/06-cosmic-loop.yaml
+
+  - date: "2026-07-11"
+    slot: evening
+    yaml: reels/transits-jul-w2/07-sky-week-jul12.yaml
