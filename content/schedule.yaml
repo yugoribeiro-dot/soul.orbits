@@ -36,3 +36,31 @@ posts:
   # === NEW CONTENT NEEDED for May 29 → Jun 7 ===
   # Build Reels for real upcoming transits: Mars trine Saturn May 28,
   # New Moon Gemini May 31, Mercury enters Cancer Jun 1, etc.
+
+  # === Sign Archetypes — Jun 29 → Jul 4 (cinematic Higgsfield reels) ===
+  # Aries published manually Jun 28. Rest scheduled below.
+  # Each reel: 5s cinematic + sign-specific caption with current transit hook.
+
+  - date: "2026-06-29"
+    slot: evening
+    yaml: reels/sign-archetypes/cancer.yaml
+
+  - date: "2026-06-30"
+    slot: evening
+    yaml: reels/sign-archetypes/libra.yaml
+
+  - date: "2026-07-01"
+    slot: evening
+    yaml: reels/sign-archetypes/capricorn.yaml
+
+  - date: "2026-07-02"
+    slot: evening
+    yaml: reels/sign-archetypes/scorpio.yaml
+
+  - date: "2026-07-03"
+    slot: evening
+    yaml: reels/sign-archetypes/pisces.yaml
+
+  - date: "2026-07-04"
+    slot: evening
+    yaml: reels/sign-archetypes/gemini.yaml
