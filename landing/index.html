@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Your free Soul Map Snapshot — a one-page personalized reading of your three most defining astrological placements. Sent within 24h.">
+<meta property="og:title" content="Soul Map Snapshot — soul.orbits">
+<meta property="og:description" content="Your three defining placements, decoded. Free. Sent within 24h.">
+<meta property="og:type" content="website">
+<title>Soul Map Snapshot — soul.orbits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wordmark">soul.orbits</div>
+  <a class="topbar-link" href="https://instagram.com/soul.orbits" target="_blank" rel="noopener">@soul.orbits</a>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-label">FREE · ONE-PAGE READING</div>
+    <h1 class="hero-headline">
+      Your three<br>
+      most defining<br>
+      placements,<br>
+      <em>decoded.</em>
+    </h1>
+    <p class="hero-sub">
+      Your Sun explains who you are.<br>
+      Your Saturn explains the lesson.<br>
+      Your North Node explains the direction.<br>
+      <span class="hero-sub-em">Sent within 24h. No spam. No upsell.</span>
+    </p>
+    <a class="hero-cta" href="#claim">Claim your Soul Map →</a>
+  </section>
+
+  <section class="what">
+    <div class="what-grid">
+      <div class="what-item">
+        <div class="what-num">01</div>
+        <h3>One page. Read in 5 minutes.</h3>
+        <p>No 60-page PDF you'll never open. Three placements, plainly written.</p>
+      </div>
+      <div class="what-item">
+        <div class="what-num">02</div>
+        <h3>Calculated, not generated.</h3>
+        <p>Real ephemeris data. Your chart, not a template with your name pasted in.</p>
+      </div>
+      <div class="what-item">
+        <div class="what-num">03</div>
+        <h3>Written like a friend.</h3>
+        <p>No jargon walls. No "as a Capricorn rising stellium in the 8th…" — clarity, not flex.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="claim" id="claim">
+    <h2 class="claim-headline">Send me my Soul Map.</h2>
+    <p class="claim-sub">Five fields. We do the rest.</p>
+
+    <form id="snapshot-form" class="form" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST">
+      <div class="field">
+        <label for="first_name">First name</label>
+        <input type="text" id="first_name" name="first_name" required autocomplete="given-name">
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="birth_date">Birth date</label>
+          <input type="date" id="birth_date" name="birth_date" required>
+        </div>
+        <div class="field">
+          <label for="birth_time">Birth time <span class="optional">(if known)</span></label>
+          <input type="time" id="birth_time" name="birth_time" placeholder="HH:MM">
+        </div>
+      </div>
+      <div class="field">
+        <label for="birth_city">Birth city, country</label>
+        <input type="text" id="birth_city" name="birth_city" required placeholder="Lisbon, Portugal" autocomplete="address-level2">
+        <span class="hint">e.g. Lisbon, Portugal · New York, USA · São Paulo, Brazil</span>
+      </div>
+
+      <input type="hidden" name="_subject" value="New Soul Map Snapshot request">
+      <input type="hidden" name="_redirect" value="thanks.html">
+
+      <button type="submit" class="submit">Send my Soul Map →</button>
+      <p class="micro">By submitting, you agree to receive your reading and occasional brand emails. Unsubscribe anytime.</p>
+    </form>
+  </section>
+
+  <section class="trust">
+    <div class="trust-row">
+      <span class="trust-item">✦ no spam</span>
+      <span class="trust-item">✦ no upsell</span>
+      <span class="trust-item">✦ delivered within 24h</span>
+      <span class="trust-item">✦ GDPR compliant</span>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-wordmark">soul.orbits</div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://instagram.com/soul.orbits" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
