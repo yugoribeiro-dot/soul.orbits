@@ -1,0 +1,55 @@
+template: carousel
+slides:
+  - template: hero_carousel
+    fields:
+      badge: "NEW"
+      pages: "1 / 5"
+      hero: heroes/01-deep-field.png
+      headline: |-
+        We changed
+        our <em>name.</em>
+      subline: Same sky. Same reading. Different door.
+      swipe: swipe →
+
+  - template: hero_carousel
+    fields:
+      badge: "BIRTHHOUR"
+      pages: "2 / 5"
+      hero: heroes/02-planet.png
+      headline: |-
+        <em>birthhour.com</em>
+      subline: The hour you arrived — read back to you.
+      swipe: keep reading →
+
+  - template: hero_carousel
+    fields:
+      badge: "WHAT IT IS"
+      pages: "3 / 5"
+      hero: heroes/03-atmosphere.png
+      headline: |-
+        Your sky,
+        <em>decoded.</em>
+      subline: Real ephemeris. Real placements. No horoscope filler.
+      swipe: keep reading →
+
+  - template: hero_carousel
+    fields:
+      badge: "WHAT'S NEW"
+      pages: "4 / 5"
+      hero: heroes/04-window.png
+      headline: |-
+        Real charts.
+        <em>Instant delivery.</em>
+      subline: Type your birth hour. Get your reading. No form dance, no waiting week.
+      swipe: last one →
+
+  - template: hero_carousel
+    fields:
+      badge: "FREE"
+      pages: "5 / 5"
+      hero: heroes/05-desk.png
+      headline: |-
+        Start with
+        <em>your own.</em>
+      subline: Free Soul Map at birthhour.com. Sun, Moon, Rising — plainly written.
+      swipe: link in bio →

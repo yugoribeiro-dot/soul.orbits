@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{{HEADLINE}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --deep-cosmos: #14122B;
+    --moonlight: #F5EFE0;
+    --old-gold: #D4A574;
+    --dusk-violet: #8B7CBC;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--deep-cosmos); }
+  body {
+    position: relative;
+    color: var(--moonlight);
+    font-family: 'Inter', sans-serif;
+    background-image: url('{{HERO}}');
+    background-size: cover;
+    background-position: center;
+  }
+  .scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg,
+      rgba(20,18,43,0.25) 0%,
+      rgba(20,18,43,0.15) 40%,
+      rgba(20,18,43,0.60) 70%,
+      rgba(20,18,43,0.92) 100%);
+  }
+  .top {
+    position: absolute;
+    top: 60px; left: 70px; right: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    z-index: 2;
+  }
+  .badge {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--old-gold);
+    padding: 8px 14px;
+    border: 1px solid rgba(212,165,116,0.5);
+    border-radius: 999px;
+    background: rgba(20,18,43,0.55);
+    backdrop-filter: blur(4px);
+  }
+  .pages {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: rgba(245,239,224,0.7);
+    text-transform: lowercase;
+  }
+  .content {
+    position: absolute;
+    left: 70px; right: 70px; bottom: 70px;
+    z-index: 2;
+  }
+  .headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 96px;
+    line-height: 1.02;
+    letter-spacing: -2px;
+    color: var(--moonlight);
+    max-width: 900px;
+  }
+  .headline em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--old-gold);
+  }
+  .subline {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: 34px;
+    line-height: 1.35;
+    color: var(--old-gold);
+    margin-top: 22px;
+    max-width: 780px;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 46px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(212,165,116,0.25);
+  }
+  .swipe {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: rgba(245,239,224,0.65);
+    text-transform: lowercase;
+  }
+  .wordmark {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: 22px;
+    letter-spacing: 4px;
+    color: var(--old-gold);
+  }
+</style>
+</head>
+<body>
+  <div class="scrim"></div>
+  <div class="top">
+    <div class="badge">{{BADGE}}</div>
+    <div class="pages">{{PAGES}}</div>
+  </div>
+  <div class="content">
+    <div class="headline">{{HEADLINE}}</div>
+    <div class="subline">{{SUBLINE}}</div>
+    <div class="footer">
+      <div class="swipe">{{SWIPE}}</div>
+      <div class="wordmark">birthhour.com</div>
+    </div>
+  </div>
+</body>
+</html>

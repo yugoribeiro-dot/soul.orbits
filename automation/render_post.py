@@ -24,6 +24,7 @@ TEMPLATE_MAP = {
     "carousel_cover": TEMPLATES / "template_b_carousel_cover.html",
     "carousel_slide": TEMPLATES / "template_b_carousel_slide.html",
     "quote": TEMPLATES / "template_c_quote.html",
+    "hero_carousel": TEMPLATES / "template_e_hero_carousel.html",
     # Stories — 1080x1920 (vertical 9:16)
     "story_daily_transit": TEMPLATES / "story_a_daily_transit.html",
     "story_which_sign": TEMPLATES / "story_b_which_sign.html",
@@ -54,6 +55,20 @@ def fill_template(template_html: str, fields: dict, slide_idx: int = 0) -> str:
     return out
 
 
+def resolve_hero(fields: dict, post_yaml: Path) -> dict:
+    """If 'hero' field is a relative path, resolve to absolute file:// URL
+    so playwright can load it as a background-image."""
+    if "hero" not in fields:
+        return fields
+    v = str(fields["hero"])
+    if v.startswith(("http://", "https://", "file://", "data:")):
+        return fields
+    p = (post_yaml.parent / v).resolve()
+    fields = dict(fields)
+    fields["hero"] = p.as_uri()
+    return fields
+
+
 def render_post(post_yaml: Path, browser) -> list[Path]:
     data = yaml.safe_load(post_yaml.read_text(encoding="utf-8"))
     out_dir = post_yaml.parent / "images"
@@ -64,7 +79,8 @@ def render_post(post_yaml: Path, browser) -> list[Path]:
         # multi-slide: data["slides"] is a list of {template, fields}
         for i, slide in enumerate(data["slides"], start=1):
             tmpl = TEMPLATE_MAP[slide["template"]]
-            html = fill_template(tmpl.read_text(encoding="utf-8"), slide["fields"], slide_idx=i)
+            fields = resolve_hero(slide["fields"], post_yaml)
+            html = fill_template(tmpl.read_text(encoding="utf-8"), fields, slide_idx=i)
             out = out_dir / f"{post_yaml.stem}-slide{i:02d}.png"
             render_html(html, out, browser)
             rendered.append(out)
