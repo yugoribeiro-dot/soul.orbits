@@ -22,5 +22,7 @@ save this. tag a scorpio. they'll know.
 
 —
 
-#scorpio #scorpiosun #plutoretrograde #pluto #astrology #evolutionaryastrology #natalchart #depthwork
+see where pluto is turning inward for you at birthhour.com — link in bio.
+
+#scorpio #birthhour #scorpiosun #plutoretrograde #pluto #astrology #evolutionaryastrology #natalchart #depthwork
 ```

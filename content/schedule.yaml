@@ -18,9 +18,13 @@ posts:
     slot: evening
     yaml: reels/sign-archetypes/cancer.yaml
 
+  # === Aug 10-21 REFRESHED (Aug 9 rebrand day) ===
+  # Sign archetypes evergreen kept; stale July transits swapped for current Aug beats.
+  # All captions now include birthhour.com CTA.
+
   - date: "2026-08-11"
     slot: evening
-    yaml: reels/transits-jul-w2/01-jupiter-leo.yaml
+    yaml: reels/transits-aug-w2/01-mars-cancer.yaml  # Mars ingress Cancer (fresh)
 
   - date: "2026-08-12"
     slot: evening
@@ -28,7 +32,7 @@ posts:
 
   - date: "2026-08-13"
     slot: evening
-    yaml: reels/transits-jul-w2/02-mars-uranus.yaml
+    yaml: reels/transits-aug-w2/02-mercury-pluto.yaml  # Merc opp Pluto (exact today)
 
   - date: "2026-08-14"
     slot: evening
@@ -36,7 +40,7 @@ posts:
 
   - date: "2026-08-15"
     slot: evening
-    yaml: reels/transits-jul-w2/03-mercury-retro.yaml
+    yaml: reels/transits-aug-w2/03-venus-jupiter.yaml  # Venus-Jupiter sextile building
 
   - date: "2026-08-16"
     slot: evening
@@ -44,7 +48,7 @@ posts:
 
   - date: "2026-08-17"
     slot: evening
-    yaml: reels/transits-jul-w2/04-sun-cancer.yaml
+    yaml: reels/transits-aug-w2/04-mercury-jupiter.yaml  # Merc conj Jupiter (exact)
 
   - date: "2026-08-18"
     slot: evening
@@ -52,7 +56,7 @@ posts:
 
   - date: "2026-08-19"
     slot: evening
-    yaml: reels/transits-jul-w2/05-saturn-neptune.yaml
+    yaml: reels/transits-aug-w2/05-mars-neptune.yaml  # Mars sq Neptune (exact)
 
   - date: "2026-08-20"
     slot: evening
@@ -60,4 +64,4 @@ posts:
 
   - date: "2026-08-21"
     slot: evening
-    yaml: reels/transits-jul-w2/07-sky-week-jul12.yaml
+    yaml: reels/transits-aug-w2/06-sky-aug22.yaml  # Sky this week Aug 22-28

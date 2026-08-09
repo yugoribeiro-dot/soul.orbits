@@ -22,5 +22,7 @@ save this. send to a pisces who's still figuring out what they actually want.
 
 —
 
-#pisces #piscessun #neptuneinpisces #neptuneinaries #astrology #evolutionaryastrology #natalchart
+see where neptune spent the last 14 years in your chart at birthhour.com — link in bio.
+
+#pisces #birthhour #piscessun #neptuneinpisces #neptuneinaries #astrology #evolutionaryastrology #natalchart
 ```

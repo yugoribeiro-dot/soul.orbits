@@ -22,5 +22,7 @@ save this. send to a libra who's been overgiving.
 
 —
 
-#libra #librasun #saturninaries #venus #astrology #evolutionaryastrology #natalchart #astrologer
+see your saturn + libra placements at birthhour.com — link in bio.
+
+#libra #birthhour #librasun #saturninaries #venus #astrology #evolutionaryastrology #natalchart #astrologer
 ```

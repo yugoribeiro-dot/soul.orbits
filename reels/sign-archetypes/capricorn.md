@@ -22,5 +22,7 @@ save this. forward to the capricorn in your life who keeps achieving.
 
 —
 
-#capricorn #capricornsun #plutoincapricorn #plutoinaquarius #astrology #evolutionaryastrology #natalchart
+see where pluto rewrote your chart at birthhour.com — link in bio.
+
+#capricorn #birthhour #capricornsun #plutoincapricorn #plutoinaquarius #astrology #evolutionaryastrology #natalchart
 ```

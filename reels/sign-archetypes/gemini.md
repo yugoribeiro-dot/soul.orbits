@@ -22,5 +22,7 @@ save this. tag a gemini who keeps "changing their mind."
 
 —
 
-#gemini #geminisun #uranusingemini #mercury #astrology #evolutionaryastrology #natalchart #astrologer
+see where uranus is breaking your patterns at birthhour.com — link in bio.
+
+#gemini #birthhour #geminisun #uranusingemini #mercury #astrology #evolutionaryastrology #natalchart #astrologer
 ```

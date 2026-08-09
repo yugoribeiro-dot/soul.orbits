@@ -22,5 +22,7 @@ save this. tag a cancer who's about to get bigger.
 
 —
 
-#cancer #cancerseason #jupiterincancer #moonsign #astrology #evolutionaryastrology #natalchart #astrologer
+see your natal cancer + jupiter placements plainly at birthhour.com — link in bio.
+
+#cancer #birthhour #cancerseason #jupiterincancer #moonsign #astrology #evolutionaryastrology #natalchart #astrologer
 ```
