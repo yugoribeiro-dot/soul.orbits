@@ -1,0 +1,120 @@
+{
+  "mini-reading": {
+    "title": "Leitura mini",
+    "subtitle": "Sol, Lua, Ascendente",
+    "description": "Três posições e uma coisa que vale a pena pensar. Gratuita, e chega por email.",
+    "whats_inside": [
+      "O teu signo solar, e o que governa de facto",
+      "O teu signo lunar, e do que precisa",
+      "O teu Ascendente, quando a hora é conhecida",
+      "Uma reflexão tirada do mapa"
+    ]
+  },
+  "natal-chart": {
+    "title": "O mapa natal",
+    "subtitle": "O céu no momento em que chegaste",
+    "description": "Uma leitura completa do teu mapa de nascimento: cada planeta, a casa em que cai, e os aspectos entre eles. Escrito em prosa, não numa tabela de palavras-chave.",
+    "whats_inside": [
+      "Os dez planetas por signo e casa",
+      "Os ângulos: Ascendente, Meio-do-Céu, e o que estabelecem",
+      "Aspectos maiores, e a tensão que cada um descreve",
+      "O teu Nodo Norte — a direcção, não o destino",
+      "Roda do mapa preparada para impressão"
+    ]
+  },
+  "solar-return": {
+    "title": "Revolução solar",
+    "subtitle": "O ano que começa no teu aniversário",
+    "description": "Um mapa levantado para o momento exacto em que o Sol regressa à posição que tinha quando nasceste. Descreve os doze meses seguintes.",
+    "whats_inside": [
+      "O mapa de revolução solar, para a tua localização",
+      "A casa que o ano enfatiza",
+      "Planetas que dominam os próximos doze meses",
+      "Onde este ano difere do anterior"
+    ]
+  },
+  "synastry": {
+    "title": "Dois mapas",
+    "subtitle": "Sinastria, sem veredicto",
+    "description": "O que acontece quando dois mapas são sobrepostos. Descrevemos a dinâmica — a facilidade e o atrito — e paramos antes de te dizer o que fazer com isso.",
+    "whats_inside": [
+      "Ambos os mapas, lidos primeiro isoladamente",
+      "Aspectos cruzados entre os dois",
+      "Onde está a facilidade, e onde custa algo",
+      "O mapa composto de pontos médios",
+      "Escrito para qualquer par, não só românticos"
+    ]
+  },
+  "transits-12-month": {
+    "title": "Doze meses de céu",
+    "subtitle": "Trânsitos, mês a mês",
+    "description": "Onde os planetas lentos vão tocar o teu mapa no próximo ano, e o que cada contacto costuma pedir a uma pessoa. Com datas, para poderes voltar.",
+    "whats_inside": [
+      "Trânsitos dos planetas exteriores, mês a mês",
+      "Contactos de Saturno e Júpiter, datados",
+      "Eclipses que caem nos teus ângulos",
+      "Janelas de retrogradação que importam ao teu mapa",
+      "O que cada trânsito costuma pedir, não prever"
+    ]
+  },
+  "baby-natal": {
+    "title": "Um mapa para quem acaba de chegar",
+    "subtitle": "Escrito para ser lido anos depois",
+    "description": "O mesmo rigor do relatório natal, escrito para uma criança — e para o adulto que um dia o vai entregar. Sem previsões sobre quem se vai tornar.",
+    "whats_inside": [
+      "O mapa de nascimento completo, calculado com precisão",
+      "O temperamento tal como o mapa o descreve",
+      "O que tende a vir com facilidade, e o que exige paciência",
+      "Escrito para ser oferecido, com uma página deixada em branco para ti",
+      "Roda do mapa preparada para impressão"
+    ]
+  },
+  "numerology": {
+    "title": "Caminho de vida",
+    "subtitle": "Numerologia, mantida honesta",
+    "description": "Os teus números de caminho de vida, expressão e impulso da alma, derivados do nome e da data de nascimento. Explicamos a aritmética em vez de a esconder.",
+    "whats_inside": [
+      "Número do caminho de vida, e como é calculado",
+      "Números de expressão e impulso da alma",
+      "O teu ano pessoal, e onde se situa no ciclo de nove anos",
+      "Números mestres, se o teu mapa tiver algum",
+      "A aritmética mostrada, para poderes conferir"
+    ]
+  },
+  "natal-art-poster": {
+    "title": "Mapa natal, impresso",
+    "subtitle": "Giclée, 50x70cm",
+    "description": "O teu mapa desenhado em geometria de linha fina e impresso em papel de algodão de 300g. A mesma roda que um astrólogo lê, feita para ficar numa parede.",
+    "whats_inside": [
+      "O teu mapa exacto, não uma aproximação decorativa",
+      "Impressão giclée, algodão 300g, 50x70cm",
+      "Linha champanhe sobre índigo profundo, na paleta da casa",
+      "Enviado enrolado em tubo rígido, sem moldura",
+      "Feito por encomenda — conta uma semana"
+    ]
+  },
+  "the-whole-sky": {
+    "title": "O céu inteiro",
+    "subtitle": "Natal, trânsitos e números",
+    "description": "As três leituras longas juntas, por menos do que a soma delas. Começa pelo mapa, depois o ano que vem, depois os números por baixo.",
+    "whats_inside": [
+      "O mapa natal, completo",
+      "Doze meses de trânsitos, com datas",
+      "A leitura numerológica do caminho de vida",
+      "Entregue num único PDF encadernado",
+      "Poupa 8 EUR face à compra em separado"
+    ]
+  },
+  "eclipse-reading": {
+    "title": "Os teus eclipses de agosto",
+    "subtitle": "Onde os dois eclipses te tocam",
+    "description": "Dois eclipses num mês — o solar total de dia 12 e o lunar de dia 28 — lidos contra o teu mapa natal, não contra o teu signo. Calculamos o momento exacto de cada eclipse, a casa do teu mapa onde cai, e os contactos que faz com os teus planetas. Escrito em prosa honesta: um eclipse não prevê nada; mostra-te onde olhar.",
+    "whats_inside": [
+      "A casa exacta do teu mapa onde cai cada eclipse",
+      "Os contactos aos teus planetas, com orbes reais",
+      "O arco entre os dois eclipses — o que abre e o que fecha",
+      "Três perguntas para o teu diário",
+      "Método à vista: horários exactos, Swiss Ephemeris, Placidus"
+    ]
+  }
+}

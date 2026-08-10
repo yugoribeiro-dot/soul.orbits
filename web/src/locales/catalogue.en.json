@@ -1,0 +1,120 @@
+{
+  "mini-reading": {
+    "title": "Mini reading",
+    "subtitle": "Sun, Moon, Rising",
+    "description": "Three placements and one thing worth sitting with. Free, and it arrives by email.",
+    "whats_inside": [
+      "Your Sun sign, and what it actually governs",
+      "Your Moon sign, and what it needs",
+      "Your Rising sign, when the birth time is known",
+      "One reflection drawn from the chart"
+    ]
+  },
+  "natal-chart": {
+    "title": "The natal chart",
+    "subtitle": "The sky the moment you arrived",
+    "description": "A full reading of your birth chart: every planet, the houses it falls in, and the aspects between them. Written as prose, not a table of keywords.",
+    "whats_inside": [
+      "All ten planets by sign and house",
+      "The angles: Ascendant, Midheaven, and what they set up",
+      "Major aspects, and the tension each one describes",
+      "Your North Node — the direction, not the destination",
+      "Chart wheel rendered for print"
+    ]
+  },
+  "solar-return": {
+    "title": "Solar return",
+    "subtitle": "The year that starts on your birthday",
+    "description": "A chart cast for the exact moment the Sun returns to where it was when you were born. It describes the twelve months that follow.",
+    "whats_inside": [
+      "The solar return chart, cast for your location",
+      "The house the year emphasises",
+      "Planets that dominate the next twelve months",
+      "Where this year differs from the last"
+    ]
+  },
+  "synastry": {
+    "title": "Two charts",
+    "subtitle": "Synastry, without the verdict",
+    "description": "What happens when two charts are laid over each other. We describe the dynamic — the ease and the friction — and stop short of telling you what to do about it.",
+    "whats_inside": [
+      "Both charts, read on their own first",
+      "Cross-aspects between the two",
+      "Where the ease is, and where it costs something",
+      "The composite midpoint chart",
+      "Written for any pairing, not only romantic ones"
+    ]
+  },
+  "transits-12-month": {
+    "title": "Twelve months of sky",
+    "subtitle": "Transits, month by month",
+    "description": "Where the slow planets will touch your chart over the next year, and what each contact tends to ask of a person. Dated, so you can come back to it.",
+    "whats_inside": [
+      "Month-by-month outer planet transits",
+      "Saturn and Jupiter contacts, dated",
+      "Eclipses that fall on your angles",
+      "Retrograde windows that matter for your chart",
+      "What each transit tends to ask, not predict"
+    ]
+  },
+  "baby-natal": {
+    "title": "A chart for a new arrival",
+    "subtitle": "Written to be read years later",
+    "description": "The same rigour as the natal report, written for a child — and for the adult who will hand it over one day. No predictions about who they will become.",
+    "whats_inside": [
+      "The full birth chart, calculated precisely",
+      "Temperament as the chart describes it",
+      "What tends to come easily, and what needs patience",
+      "Written to be given, with a page left blank for you",
+      "Chart wheel rendered for print"
+    ]
+  },
+  "numerology": {
+    "title": "Life path",
+    "subtitle": "Numerology, kept honest",
+    "description": "Your life path, expression and soul urge numbers, derived from your name and date of birth. We explain the arithmetic rather than hiding it.",
+    "whats_inside": [
+      "Life path number, and how it is calculated",
+      "Expression and soul urge numbers",
+      "Your personal year, and where it sits in the nine-year cycle",
+      "Master numbers, if your chart carries any",
+      "The arithmetic shown, so you can check it"
+    ]
+  },
+  "natal-art-poster": {
+    "title": "Natal chart, printed",
+    "subtitle": "Giclée, 50x70cm",
+    "description": "Your chart drawn as fine hairline geometry and printed on 300gsm cotton stock. The same wheel an astrologer reads, made to hang on a wall.",
+    "whats_inside": [
+      "Your exact chart, not a decorative approximation",
+      "Giclée print, 300gsm cotton rag, 50x70cm",
+      "Champagne line on deep indigo, matched to the house palette",
+      "Ships rolled in a rigid tube, unframed",
+      "Made to order — allow a week"
+    ]
+  },
+  "the-whole-sky": {
+    "title": "The whole sky",
+    "subtitle": "Natal, transits and numbers",
+    "description": "The three long readings together, at less than the sum of them. Start with the chart, then the year ahead, then the numbers underneath.",
+    "whats_inside": [
+      "The natal chart, in full",
+      "Twelve months of transits, dated",
+      "The numerology life path reading",
+      "Delivered as one bound PDF",
+      "Saves EUR 8 against buying separately"
+    ]
+  },
+  "eclipse-reading": {
+    "title": "Your August eclipses",
+    "subtitle": "Where the two eclipses touch you",
+    "description": "Two eclipses in one month — the total solar on the 12th and the lunar on the 28th — read against your natal chart, not your Sun sign. We compute the exact moment of each eclipse, the house of your chart it lands in, and the contacts it makes with your planets. Written in honest prose: an eclipse predicts nothing; it shows you where to look.",
+    "whats_inside": [
+      "The exact house of your chart each eclipse lands in",
+      "Contacts to your planets, with real orbs",
+      "The arc between the two — what opens and what closes",
+      "Three questions for your journal",
+      "Method in the open: exact timings, Swiss Ephemeris, Placidus"
+    ]
+  }
+}

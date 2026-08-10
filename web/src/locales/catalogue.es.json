@@ -1,0 +1,120 @@
+{
+  "mini-reading": {
+    "title": "Lectura mini",
+    "subtitle": "Sol, Luna, Ascendente",
+    "description": "Tres posiciones y una cosa en la que vale la pena detenerse. Gratis, y llega por email.",
+    "whats_inside": [
+      "Tu signo solar, y lo que gobierna de verdad",
+      "Tu signo lunar, y lo que necesita",
+      "Tu Ascendente, cuando se conoce la hora",
+      "Una reflexión sacada de la carta"
+    ]
+  },
+  "natal-chart": {
+    "title": "La carta natal",
+    "subtitle": "El cielo del momento en que llegaste",
+    "description": "Una lectura completa de tu carta de nacimiento: cada planeta, la casa en la que cae, y los aspectos entre ellos. Escrito en prosa, no en una tabla de palabras clave.",
+    "whats_inside": [
+      "Los diez planetas por signo y casa",
+      "Los ángulos: Ascendente, Medio Cielo, y lo que establecen",
+      "Aspectos mayores, y la tensión que describe cada uno",
+      "Tu Nodo Norte — la dirección, no el destino",
+      "Rueda de la carta preparada para imprimir"
+    ]
+  },
+  "solar-return": {
+    "title": "Revolución solar",
+    "subtitle": "El año que empieza en tu cumpleaños",
+    "description": "Una carta levantada para el momento exacto en que el Sol vuelve a donde estaba cuando naciste. Describe los doce meses siguientes.",
+    "whats_inside": [
+      "La carta de revolución solar, para tu ubicación",
+      "La casa que el año enfatiza",
+      "Planetas que dominan los próximos doce meses",
+      "En qué se diferencia este año del anterior"
+    ]
+  },
+  "synastry": {
+    "title": "Dos cartas",
+    "subtitle": "Sinastría, sin veredicto",
+    "description": "Lo que pasa cuando dos cartas se superponen. Describimos la dinámica — la facilidad y la fricción — y paramos antes de decirte qué hacer con ello.",
+    "whats_inside": [
+      "Ambas cartas, leídas primero por separado",
+      "Aspectos cruzados entre las dos",
+      "Dónde está la facilidad, y dónde cuesta algo",
+      "La carta compuesta de puntos medios",
+      "Escrito para cualquier pareja, no solo románticas"
+    ]
+  },
+  "transits-12-month": {
+    "title": "Doce meses de cielo",
+    "subtitle": "Tránsitos, mes a mes",
+    "description": "Dónde tocarán los planetas lentos tu carta durante el próximo año, y qué suele pedir cada contacto. Con fechas, para que puedas volver.",
+    "whats_inside": [
+      "Tránsitos de planetas exteriores, mes a mes",
+      "Contactos de Saturno y Júpiter, fechados",
+      "Eclipses que caen sobre tus ángulos",
+      "Ventanas de retrogradación que importan a tu carta",
+      "Lo que cada tránsito suele pedir, no predecir"
+    ]
+  },
+  "baby-natal": {
+    "title": "Una carta para quien acaba de llegar",
+    "subtitle": "Escrito para leerse años después",
+    "description": "El mismo rigor que el informe natal, escrito para un niño — y para el adulto que algún día lo entregará. Sin predicciones sobre en quién se convertirá.",
+    "whats_inside": [
+      "La carta de nacimiento completa, calculada con precisión",
+      "El temperamento tal como lo describe la carta",
+      "Lo que suele venir con facilidad, y lo que exige paciencia",
+      "Escrito para regalarse, con una página en blanco para ti",
+      "Rueda de la carta preparada para imprimir"
+    ]
+  },
+  "numerology": {
+    "title": "Camino de vida",
+    "subtitle": "Numerología, mantenida honesta",
+    "description": "Tus números de camino de vida, expresión e impulso del alma, derivados de tu nombre y fecha de nacimiento. Explicamos la aritmética en vez de esconderla.",
+    "whats_inside": [
+      "Número del camino de vida, y cómo se calcula",
+      "Números de expresión e impulso del alma",
+      "Tu año personal, y dónde cae en el ciclo de nueve años",
+      "Números maestros, si tu carta lleva alguno",
+      "La aritmética a la vista, para que puedas comprobarla"
+    ]
+  },
+  "natal-art-poster": {
+    "title": "Carta natal, impresa",
+    "subtitle": "Giclée, 50x70cm",
+    "description": "Tu carta dibujada en geometría de línea fina e impresa en papel de algodón de 300g. La misma rueda que lee un astrólogo, hecha para colgar en una pared.",
+    "whats_inside": [
+      "Tu carta exacta, no una aproximación decorativa",
+      "Impresión giclée, algodón 300g, 50x70cm",
+      "Línea champán sobre índigo profundo, en la paleta de la casa",
+      "Se envía enrollada en tubo rígido, sin marco",
+      "Hecho por encargo — cuenta una semana"
+    ]
+  },
+  "the-whole-sky": {
+    "title": "El cielo entero",
+    "subtitle": "Natal, tránsitos y números",
+    "description": "Las tres lecturas largas juntas, por menos que su suma. Empieza por la carta, después el año que viene, después los números de debajo.",
+    "whats_inside": [
+      "La carta natal, completa",
+      "Doce meses de tránsitos, con fechas",
+      "La lectura numerológica del camino de vida",
+      "Se entrega en un único PDF encuadernado",
+      "Ahorra 8 EUR frente a comprarlas por separado"
+    ]
+  },
+  "eclipse-reading": {
+    "title": "Tus eclipses de agosto",
+    "subtitle": "Dónde te tocan los dos eclipses",
+    "description": "Dos eclipses en un mes — el solar total del día 12 y el lunar del 28 — leídos contra tu carta natal, no contra tu signo. Calculamos el momento exacto de cada eclipse, la casa de tu carta donde cae, y los contactos que hace con tus planetas. Escrito en prosa honesta: un eclipse no predice nada; te muestra dónde mirar.",
+    "whats_inside": [
+      "La casa exacta de tu carta donde cae cada eclipse",
+      "Los contactos a tus planetas, con orbes reales",
+      "El arco entre los dos — lo que abre y lo que cierra",
+      "Tres preguntas para tu diario",
+      "Método a la vista: horarios exactos, Swiss Ephemeris, Placidus"
+    ]
+  }
+}
