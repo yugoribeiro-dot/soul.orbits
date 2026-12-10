@@ -1,0 +1,26 @@
+template: remote
+caption: 'A data de nascimento dá os signos dos planetas. A hora dá o resto do mapa.
+
+
+  O Ascendente, o signo que nascia a leste nesse momento, dá a volta ao zodíaco em 24 horas: avança, em média, um grau a cada quatro minutos.
+
+
+  As casas, as doze divisões do mapa, contam-se a partir do Ascendente. Sem hora, não se sabe em que casa fica cada planeta.
+
+
+  A Lua anda cerca de 13 graus por dia e muda de signo a cada dois dias e meio. Em dia de mudança, só a hora diz em que signo estava.
+
+
+  A hora costuma constar do registo de nascimento.
+
+
+  birthhour.com (link na bio)
+
+
+  #astrologia #mapaastral #horadenascimento #ascendente #leromapa'
+image_urls:
+- https://coboxlkegychnyigjaze.supabase.co/functions/v1/post-image?v=3&bg=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_3FjZgRmg0Ek2jKxPLfi0lB15wc4%2Fhf_20261129_150133_557e0341-fb16-4601-84dd-d5ff3014fcbd.png&theme=light&pos=bottom&t=Porque+%C3%A9+que+a+hora+de+nascimento+conta.&tag=Ler+o+mapa&s=A+data+d%C3%A1+os+signos+dos+planetas.+A+hora+d%C3%A1+o+Ascendente+e+as+casas.
+- https://coboxlkegychnyigjaze.supabase.co/functions/v1/post-image?v=3&bg=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_3FjZgRmg0Ek2jKxPLfi0lB15wc4%2Fhf_20261129_150134_6ab4b6b1-719b-4f79-94fe-007027d7eb74.png&theme=light&pos=bottom&t=O+Ascendente+avan%C3%A7a+cerca+de+um+grau+a+cada+quatro+minutos.&tag=Ascendente&s=%C3%89+o+signo+que+nascia+a+leste+no+momento+do+nascimento.+D%C3%A1+a+volta+ao+zod%C3%ADaco+em+24+horas.
+- https://coboxlkegychnyigjaze.supabase.co/functions/v1/post-image?v=3&bg=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_3FjZgRmg0Ek2jKxPLfi0lB15wc4%2Fhf_20261129_150144_dd1ee013-68e8-4137-ac30-c1bff54bf82b.png&theme=light&pos=bottom&t=As+casas+contam-se+a+partir+do+Ascendente.&tag=Casas&s=S%C3%A3o+as+doze+divis%C3%B5es+do+mapa.+Sem+hora%2C+n%C3%A3o+se+sabe+em+que+casa+fica+cada+planeta.
+- https://coboxlkegychnyigjaze.supabase.co/functions/v1/post-image?v=3&bg=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_3FjZgRmg0Ek2jKxPLfi0lB15wc4%2Fhf_20261129_150722_d00f24e9-1c42-4e81-91c1-5e9f02707281.png&theme=dark&pos=top&t=A+Lua+anda+cerca+de+13+graus+por+dia.&tag=Lua&s=Muda+de+signo+a+cada+dois+dias+e+meio.+Em+dia+de+mudan%C3%A7a%2C+s%C3%B3+a+hora+diz+em+que+signo+estava.
+- https://coboxlkegychnyigjaze.supabase.co/functions/v1/post-image?v=3&bg=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_3FjZgRmg0Ek2jKxPLfi0lB15wc4%2Fhf_20261129_150145_d758495b-1185-4f07-80a2-bb5f6e521bf3.png&theme=dark&pos=top&t=O+mapa+com+hora%2C+em+birthhour.com&tag=Gr%C3%A1tis&s=Data%2C+hora+e+lugar+em+birthhour.com%2Fpt%2Fmapa-astral.+Os+graus+ficam+%C3%A0+vista.

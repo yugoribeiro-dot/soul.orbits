@@ -1,0 +1,35 @@
+{
+ "caption": "A data de nascimento dá os signos dos planetas. A hora dá o resto do mapa.\n\nO Ascendente, o signo que nascia a leste nesse momento, dá a volta ao zodíaco em 24 horas: avança, em média, um grau a cada quatro minutos.\n\nAs casas, as doze divisões do mapa, contam-se a partir do Ascendente. Sem hora, não se sabe em que casa fica cada planeta.\n\nA Lua anda cerca de 13 graus por dia e muda de signo a cada dois dias e meio. Em dia de mudança, só a hora diz em que signo estava.\n\nA hora costuma constar do registo de nascimento.\n\nbirthhour.com (link na bio)\n\n#astrologia #mapaastral #horadenascimento #ascendente #leromapa",
+ "slides": [
+  {
+   "fundo": "instrumento-astrolabio",
+   "tag": "Ler o mapa",
+   "t": "Porque é que a hora de nascimento conta.",
+   "s": "A data dá os signos dos planetas. A hora dá o Ascendente e as casas."
+  },
+  {
+   "fundo": "instrumento-telescopio",
+   "tag": "Ascendente",
+   "t": "O Ascendente avança cerca de um grau a cada quatro minutos.",
+   "s": "É o signo que nascia a leste no momento do nascimento. Dá a volta ao zodíaco em 24 horas."
+  },
+  {
+   "fundo": "instrumento-planetario",
+   "tag": "Casas",
+   "t": "As casas contam-se a partir do Ascendente.",
+   "s": "São as doze divisões do mapa. Sem hora, não se sabe em que casa fica cada planeta."
+  },
+  {
+   "fundo": "planeta-lua",
+   "tag": "Lua",
+   "t": "A Lua anda cerca de 13 graus por dia.",
+   "s": "Muda de signo a cada dois dias e meio. Em dia de mudança, só a hora diz em que signo estava."
+  },
+  {
+   "fundo": "paisagem-falesia",
+   "tag": "Grátis",
+   "t": "O mapa com hora, em birthhour.com",
+   "s": "Data, hora e lugar em birthhour.com/pt/mapa-astral. Os graus ficam à vista."
+  }
+ ]
+}

@@ -65,3 +65,25 @@ posts:
   - date: "2026-08-21"
     slot: evening
     yaml: reels/transits-aug-w2/06-sky-aug22.yaml  # Sky this week Aug 22-28
+
+  # === Dec 14 → Dec 18: semana aprovada pelo Hugo (template remote) ===
+
+  - date: "2026-12-14"
+    slot: primary
+    yaml: content/posts/2026-12-14-ceu-da-semana/2026-12-14-ceu-da-semana.yaml
+
+  - date: "2026-12-15"
+    slot: primary
+    yaml: content/posts/2026-12-15-hora-de-nascimento/2026-12-15-hora-de-nascimento.yaml
+
+  - date: "2026-12-16"
+    slot: primary
+    yaml: content/posts/2026-12-16-ceu-de-hoje/2026-12-16-ceu-de-hoje.yaml
+
+  - date: "2026-12-17"
+    slot: primary
+    yaml: content/posts/2026-12-17-caminho-de-vida-1/2026-12-17-caminho-de-vida-1.yaml
+
+  - date: "2026-12-18"
+    slot: primary
+    yaml: content/posts/2026-12-18-reflexao-noite-longa/2026-12-18-reflexao-noite-longa.yaml
