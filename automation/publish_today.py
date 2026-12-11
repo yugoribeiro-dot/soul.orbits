@@ -112,7 +112,8 @@ def run() -> None:
     data = yaml.safe_load(post_yaml.read_text(encoding="utf-8"))
 
     # Render carousels and singles. Reels skip render — MP4 is pre-built.
-    if data.get("template") != "reel":
+    # Remote posts use ready-made public image URLs — nothing to render either.
+    if data.get("template") not in ("reel", "remote"):
         print(f"[publish_today] rendering {post_yaml.name}...", flush=True)
         subprocess.run(
             [sys.executable, str(ROOT / "automation" / "render_post.py"), str(post_yaml)],

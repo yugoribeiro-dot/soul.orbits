@@ -290,6 +290,58 @@ def publish_carousel(post_yaml: Path, caption: str, ig_user_id: str, token: str)
     return {"type": "carousel", "parent_id": parent_id, "media_id": pub["id"], "children": child_ids}
 
 
+def publish_remote(data: dict, ig_user_id: str, token: str) -> dict:
+    """
+    template: remote — images are already public URLs (post-image generator),
+    caption lives in the YAML. One URL = single post, 2-10 URLs = carousel.
+    """
+    urls = data.get("image_urls") or []
+    caption = (data.get("caption") or "").strip()
+    if not urls:
+        raise SystemExit("remote post needs image_urls")
+    if len(urls) > 10:
+        raise SystemExit(f"carousel max 10 slides, got {len(urls)}")
+
+    if len(urls) == 1:
+        res = http_post(
+            f"{ig_user_id}/media",
+            {"image_url": urls[0], "caption": caption, "access_token": token},
+        )
+        creation_id = res["id"]
+        wait_for_container(creation_id, token)
+        pub = http_post(
+            f"{ig_user_id}/media_publish",
+            {"creation_id": creation_id, "access_token": token},
+        )
+        return {"type": "single", "creation_id": creation_id, "media_id": pub["id"]}
+
+    child_ids = []
+    for url in urls:
+        res = http_post(
+            f"{ig_user_id}/media",
+            {"image_url": url, "is_carousel_item": "true", "access_token": token},
+        )
+        child_ids.append(res["id"])
+    for cid in child_ids:
+        wait_for_container(cid, token)
+    parent = http_post(
+        f"{ig_user_id}/media",
+        {
+            "media_type": "CAROUSEL",
+            "children": ",".join(child_ids),
+            "caption": caption,
+            "access_token": token,
+        },
+    )
+    parent_id = parent["id"]
+    wait_for_container(parent_id, token)
+    pub = http_post(
+        f"{ig_user_id}/media_publish",
+        {"creation_id": parent_id, "access_token": token},
+    )
+    return {"type": "carousel", "parent_id": parent_id, "media_id": pub["id"], "children": child_ids}
+
+
 def load_caption(post_yaml: Path) -> str:
     """
     Caption lives in the sibling .md file.
@@ -325,11 +377,15 @@ def main():
 
     data = yaml.safe_load(post_yaml.read_text(encoding="utf-8"))
     # Stories don't use captions (text is baked into the image).
-    caption = "" if data["template"].startswith("story_") else load_caption(post_yaml)
+    # Remote posts carry their caption in the YAML.
+    no_md = data["template"].startswith("story_") or data["template"] == "remote"
+    caption = "" if no_md else load_caption(post_yaml)
     token = env("META_ACCESS_TOKEN")
     ig_user_id = env("IG_USER_ID")
 
-    if data["template"] == "carousel":
+    if data["template"] == "remote":
+        result = publish_remote(data, ig_user_id, token)
+    elif data["template"] == "carousel":
         result = publish_carousel(post_yaml, caption, ig_user_id, token)
     elif data["template"] == "reel":
         result = publish_reel(post_yaml, caption, ig_user_id, token)
